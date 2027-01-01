@@ -3,7 +3,7 @@ module github.com/grafana/xk6-docs
 go 1.26.0
 
 require (
-	github.com/charmbracelet/glamour v1.0.0
+	github.com/charmbracelet/glamour v1.0.1
 	github.com/creack/pty v1.1.24
 	github.com/go-git/go-git/v5 v5.19.3
 	github.com/grafana/xk6-docs/docs v0.2.0
